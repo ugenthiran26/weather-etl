@@ -1,5 +1,7 @@
 # Weather ETL Pipeline
 
+**Live demo:** https://weather-etl-yz3sw5gujhu26dn6yjxuu4.streamlit.app/
+
 A Python and MySQL data pipeline that collects hourly weather data for Coimbatore from a public API, cleans it, stores it in a database, and analyses it with SQL.
 
 ## How it works
