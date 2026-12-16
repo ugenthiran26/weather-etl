@@ -58,6 +58,15 @@ Python, pandas, requests, SQLAlchemy, PyMySQL, MySQL, SQL, Git
    ```
    mysql -u etl_user -p -t weather_db < analysis.sql
    ```
+## Dashboard
+
+`dashboard/app.py` is a Streamlit page that reuses the pipeline's extract and transform steps and shows the results without MySQL.
+
+```
+pip install -r dashboard/requirements.txt
+streamlit run dashboard/app.py
+```
+
 ## Screenshots
 
 ### Pipeline run
@@ -90,4 +99,4 @@ Python, pandas, requests, SQLAlchemy, PyMySQL, MySQL, SQL, Git
 
 - Schedule the pipeline to run daily
 - Add a second data source and join the tables in SQL
-- Build a simple dashboard from the results
+- Point the dashboard at a hosted database instead of fetching from the API
